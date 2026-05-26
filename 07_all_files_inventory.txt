@@ -1,0 +1,25 @@
+==================================================
+COMPLETE FILE INVENTORY
+==================================================
+
+FILES DOWNLOADED:
+
+TYPE     NAME                      SIZE
+----     ----                      ----
+HTML     homepage.html             5.6KB
+HTML     reseller_login.html       5.7KB
+HTML     admin_resellers.html      21.7KB
+HTML     admin_bots.html           18KB
+CSS      app.css (index-Czo9N4h6)  80KB
+JS       app.js (index-B868_4C-)   522KB
+C#       KeyAuth_KeyVault.cs       27KB
+C++      auth_keyvault.cpp         70KB
+PNG      favicon.png               157KB
+MP3      ElevenLabs_*.mp3          35KB
+MP3      login-error_*.mp3         48KB
+ENV      .env                      403 (BLOCKED)
+
+TOTAL FILES: 12 downloaded + 1 blocked
+TOTAL SIZE: ~1.3MB
+
+DISCOVERED ROUTES: 38 frontend routes + 23 API endpoints

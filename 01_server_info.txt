@@ -1,0 +1,25 @@
+==================================================
+KEYAUTH-MANAGER.ONLINE - SERVER INFORMATION
+==================================================
+
+DOMAIN:          https://www.keyauth-manager.online/
+RESOLVED IP:     168.119.36.223
+WEB SERVER:      LiteSpeed Web Server
+BACKEND API:     openresty/1.29.2.3 (api/* routes proxied)
+FRAMEWORK:       React SPA (Vite build)
+HOMEPAGE SIZE:   5,560 bytes (SPA shell)
+
+SITE DESCRIPTION: KeyAuth Manager - Software Licensing Platform
+- Full authentication & licensing platform
+- Manage applications, licenses, users, tokens
+- Reseller system with dedicated portals
+- Discord & Telegram bot integrations
+
+CONTACT:
+- GitHub: BINM7MD, Roblox932
+- Admin interface at /admin_resellers.html, /admin_bots.html
+
+SECURITY HEADERS:
+- alt-svc: h3=":443"; ma=2592000 (HTTP/3 support)
+- Missing: X-XSS-Protection, X-Content-Type-Options, X-Frame-Options
+

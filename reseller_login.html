@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reseller Login - SUJITH CHEATS OFFICIAL</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon-cyan: #00f0ff;
+            --neon-purple: #b400ff;
+            --neon-pink: #ff00aa;
+            --neon-green: #00ff88;
+            --neon-red: #ff0044;
+            --dark-bg: #0a0a0f;
+            --dark-card: #12121a;
+            --dark-border: #2a2a4a;
+            --text-primary: #e0e0ff;
+            --text-muted: #8888aa;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--dark-bg);
+            color: var(--text-primary);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(0,240,255,0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 50%, rgba(180,0,255,0.08) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .login-card {
+            background: var(--dark-card);
+            border: 1px solid var(--dark-border);
+            padding: 2.5rem;
+            border-radius: 1rem;
+            width: 100%;
+            max-width: 400px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 0 30px rgba(0,240,255,0.05), 0 10px 25px -5px rgba(0,0,0,0.5);
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .logo-text {
+            text-align: center;
+            margin-bottom: 0.25rem;
+        }
+        .logo-text h1 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #00f0ff, #b400ff, #ff00aa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .logo-text .sub {
+            font-size: 0.6rem;
+            font-weight: 700;
+            color: var(--neon-cyan);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            -webkit-text-fill-color: var(--neon-cyan);
+            text-shadow: 0 0 10px rgba(0,240,255,0.5);
+        }
+        p.subtitle {
+            color: var(--text-muted);
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 0.875rem;
+        }
+
+        .form-group { margin-bottom: 1.25rem; }
+        label { display: block; font-size: 0.875rem; margin-bottom: 0.5rem; color: var(--text-muted); }
+        input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background: #0a0a0f;
+            border: 1px solid var(--dark-border);
+            border-radius: 0.5rem;
+            color: var(--text-primary);
+            font-size: 1rem;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            outline: none;
+        }
+        input:focus {
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 0 2px rgba(0,240,255,0.1), 0 0 15px rgba(0,240,255,0.05);
+        }
+
+        button {
+            width: 100%;
+            padding: 0.75rem;
+            background: linear-gradient(135deg, #00f0ff, #b400ff);
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 1rem;
+            font-size: 0.95rem;
+        }
+        button:hover {
+            box-shadow: 0 0 20px rgba(0,240,255,0.3), 0 0 40px rgba(180,0,255,0.2);
+            transform: translateY(-1px);
+        }
+        button:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
+
+        #error-msg {
+            color: var(--neon-red);
+            font-size: 0.875rem;
+            margin-top: 1rem;
+            text-align: center;
+            display: none;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 1.5rem;
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .back-link:hover { color: var(--neon-cyan); text-shadow: 0 0 8px rgba(0,240,255,0.3); }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <div class="logo-text">
+            <h1>SUJITH CHEATS</h1>
+            <div class="sub">OFFICIAL</div>
+        </div>
+        <p class="subtitle">Reseller Portal Access</p>
+        
+        <form id="reseller-login-form">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Reseller Username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            <button type="submit">Login to Dashboard</button>
+        </form>
+        
+        <div id="error-msg"></div>
+        
+        <a href="/" class="back-link">Return to Main Page</a>
+    </div>
+
+    <script>
+        document.getElementById('reseller-login-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const errorDiv = document.getElementById('error-msg');
+            
+            errorDiv.style.display = 'none';
+            btn.disabled = true;
+            btn.innerText = 'Authenticating...';
+
+            const payload = {
+                username: document.getElementById('username').value,
+                password: document.getElementById('password').value
+            };
+
+            try {
+                const response = await fetch('/api/reseller/auth.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    window.location.href = '/reseller_dashboard.html';
+                } else {
+                    errorDiv.innerText = data.message || 'Login failed';
+                    errorDiv.style.display = 'block';
+                }
+            } catch (err) {
+                errorDiv.innerText = 'Connection error';
+                errorDiv.style.display = 'block';
+            } finally {
+                btn.disabled = false;
+                btn.innerText = 'Login to Dashboard';
+            }
+        });
+    </script>
+</body>
+</html>
+

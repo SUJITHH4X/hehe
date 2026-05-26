@@ -1,0 +1,42 @@
+==================================================
+API ENDPOINTS DISCOVERED
+==================================================
+
+API Base: /api/1.2/ and /api/1.3/ (openresty backend)
+Server: openresty/1.29.2.3 (detected from 415 responses)
+
+AUTH ENDPOINTS:
+POST /api/login              - Login
+POST /api/logout             - Logout
+POST /api/local/login        - Local login
+POST /api/local/logout       - Local logout
+POST /api/local/register     - Local register
+GET  /api/local/user         - Get local user
+GET  /api/auth/user          - Auth user info
+
+APPLICATION ENDPOINTS:
+GET/POST /api/applications   - Applications CRUD
+GET      /api/public-key     - Get public key
+
+LICENSE ENDPOINTS:
+GET/POST /api/licenses       - Licenses management
+POST     /api/licenses/bulk-delete - Bulk delete
+POST     /api/licenses/extend      - Extend license
+
+USER ENDPOINTS:
+GET/POST /api/users          - Users management
+POST     /api/users/bulk-delete    - Bulk delete
+POST     /api/users/reset-hwid    - Reset HWID
+
+TOKEN ENDPOINTS:
+GET/POST /api/tokens         - Token management
+POST     /api/tokens/bulk-delete  - Bulk delete
+
+OTHER:
+GET      /api/sellers        - Sellers list
+GET      /api/statistics     - Platform statistics (returns JSON)
+GET      /api/download/discord-bot - Download Discord bot
+GET      /api/download/telegram-bot - Download Telegram bot
+
+NOTE: API returns 415 Unsupported Media Type without
+proper authentication headers

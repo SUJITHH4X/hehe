@@ -1,0 +1,43 @@
+==================================================
+REACT SPA - ALL FRONTEND ROUTES DISCOVERED
+==================================================
+
+Source: Reverse engineered from /assets/index-B868_4C-.js (522KB)
+
+MAIN PAGES:
+/                     - Homepage
+/login                - Login page
+/register             - Registration page
+/dashboard            - Main dashboard
+/dashboard/apps       - Manage applications
+/dashboard/licenses   - Manage licenses
+/dashboard/users      - Manage users
+/dashboard/tokens     - Manage API tokens
+/dashboard/settings   - Account settings
+/dashboard/statistics - Platform statistics
+
+KEY MANAGEMENT:
+/add-license          - Add license
+/add-user             - Add user
+/delete-license       - Delete license
+/delete-user          - Delete user
+/ban                  - Ban user
+/unban                - Unban user
+/reset-user           - Reset user HWID
+/verify               - Verify
+/verify-license       - Verify license
+/verify-user          - Verify user
+/fetch-all-keys       - List all keys
+/fetch-all-users      - List all users
+/user-data            - Get user data
+/app-details          - App details
+/app-stats            - App statistics
+/setseller            - Set seller role
+/create               - Create item
+/license-info         - License information
+
+STATIC HTML PAGES:
+/favicon.png          157KB - Favicon/logo
+/reseller_login.html  5.7KB - Reseller login page
+/admin_resellers.html 21.7KB - Admin reseller management panel
+/admin_bots.html      18KB - Bot integrations management page

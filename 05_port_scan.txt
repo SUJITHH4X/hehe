@@ -1,0 +1,28 @@
+==================================================
+PORT SCAN RESULTS - 168.119.36.223
+==================================================
+
+PORT    SERVICE      DETAILS
+-----   -------      -------
+21/tcp  FTP          File Transfer
+22/tcp  SSH          Secure Shell
+25/tcp  SMTP         Mail
+53/tcp  DNS          Domain Name
+80/tcp  HTTP         LiteSpeed (redirects to HTTPS)
+110/tcp POP3         Mail
+143/tcp IMAP         Mail
+443/tcp HTTPS        Main web server (LiteSpeed + openresty)
+465/tcp SMTPS        Secure SMTP
+587/tcp SMTP         Mail submission
+993/tcp IMAPS        Secure IMAP
+995/tcp POP3S        Secure POP3
+2082/tcp cPanel      cPanel (insecure)
+2083/tcp cPanel SSL  cPanel (secure)
+2086/tcp WHM         Web Host Manager (insecure)
+2087/tcp WHM SSL     Web Host Manager (secure)
+2095/tcp Webmail     Webmail (insecure)
+2096/tcp Webmail SSL Webmail (secure)
+3306/tcp MySQL       MySQL Database
+
+HOSTING: cPanel/WHM environment
+19 open ports discovered

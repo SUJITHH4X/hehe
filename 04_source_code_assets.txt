@@ -1,0 +1,22 @@
+==================================================
+SOURCE CODE & ASSETS FOUND
+==================================================
+
+SOURCE CODE FILES:
+/KeyAuth_KeyVault.cs          27KB  - C# KeyVault API wrapper
+/auth_keyvault.cpp            70KB  - C++ KeyAuth implementation
+
+CRITICAL: Hardcoded API Public Key in auth_keyvault.cpp:
+"7e37f04cfa24ab0b276bf7db0f64a2916d787a4068d8d57fa306795f7c210122"
+
+JS BUNDLE:
+/assets/index-B868_4C-.js     522KB - Main React app bundle
+/assets/index-Czo9N4h6.css    80KB  - Main stylesheet
+
+AUDIO FILES:
+/assets/ElevenLabs_2026_02_20T12_28_13_Gojo_Calm__...mp3  35KB
+/assets/login-error_1771588547644-CJkkTdQv.mp3            48KB
+
+OTHER FILES:
+/favicon.png                  157KB - Favicon/logo
+/.env                         403 FORBIDDEN (file exists, access denied)
